@@ -6,3 +6,36 @@ data/
 runs/
 results/
 footage/
+
+# --- Unity project (DynamicMROutlines/) ---
+# Generated folders (keep Assets/, Packages/, ProjectSettings/ and every .meta file tracked)
+/DynamicMROutlines/[Ll]ibrary/
+/DynamicMROutlines/[Tt]emp/
+/DynamicMROutlines/[Oo]bj/
+/DynamicMROutlines/[Bb]uild/
+/DynamicMROutlines/[Bb]uilds/
+/DynamicMROutlines/[Ll]ogs/
+/DynamicMROutlines/[Uu]ser[Ss]ettings/
+/DynamicMROutlines/[Mm]emoryCaptures/
+/DynamicMROutlines/[Rr]ecordings/
+# IDE / generated project files
+/DynamicMROutlines/.vs/
+/DynamicMROutlines/.vscode/
+/DynamicMROutlines/.idea/
+/DynamicMROutlines/*.csproj
+/DynamicMROutlines/*.sln
+/DynamicMROutlines/*.suo
+/DynamicMROutlines/*.user
+/DynamicMROutlines/*.pidb
+/DynamicMROutlines/*.userprefs
+# Build outputs and crash/diagnostic files
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+/DynamicMROutlines/Assets/AssetStoreTools*
+/DynamicMROutlines/sysinfo.txt
+# Android Gradle / Resolver leftovers
+/DynamicMROutlines/Assets/Plugins/Android/*.gradle.tmp
+/DynamicMROutlines/Assets/GeneratedLocalRepo/

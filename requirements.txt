@@ -1,0 +1,7 @@
+opencv-python>=4.8
+numpy>=1.26
+scikit-image>=0.22   # Chan-Vese active contour
+pytest>=8
+# Optional, for the SAM 2 comparison (not needed for the classical MVP):
+# torch
+# sam2

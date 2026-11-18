@@ -1,0 +1,22 @@
+{
+  "blur": 5,
+  "edge_percentile": 80,
+  "low_ratio": 0.4,
+  "min_high": 15,
+  "margin": 0.15,
+  "close_sizes": [
+    3,
+    5,
+    7,
+    9,
+    13,
+    17,
+    25,
+    35
+  ],
+  "min_fill": 0.35,
+  "max_fill": 0.97,
+  "open_size": 3,
+  "colorspace": "bgr",
+  "fallback": "hull"
+}

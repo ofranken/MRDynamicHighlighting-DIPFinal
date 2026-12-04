@@ -1,0 +1,5 @@
+{
+  "name": "bottle_holding",
+  "condition": "occluded",
+  "source": "footage/waterbottle-holding.MOV"
+}

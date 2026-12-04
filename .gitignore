@@ -2,10 +2,19 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-data/
-runs/
-results/
 footage/
+
+# --- Backed up on purpose (PRIVATE repo only): frames, Quest metadata, boxes, outlines, result tables ---
+# data/<scene>/{frames,quest_meta,gt,boxes.json,scene.json} and results/**/*.csv|json are tracked.
+# Derived or throwaway outputs stay out (comments must be on their own lines in .gitignore).
+# Per-method masks, overlays, packets: regenerate with `mrhighlight run`.
+runs/
+# Archived frames not selected for labeling.
+data/_unused*/
+# Generated test scenes: regenerate with `mrhighlight synth`.
+data/synthetic_*/
+# Generated HTML viewers and their images: regenerate with `mrhighlight viewer`.
+results/**/viewer/
 
 # --- Unity project (DynamicMROutlines/) ---
 # Generated folders (keep Assets/, Packages/, ProjectSettings/ and every .meta file tracked)

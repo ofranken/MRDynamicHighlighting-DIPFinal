@@ -1,0 +1,83 @@
+{
+  "n_objects": 62,
+  "groups": [
+    "bottle",
+    "pencil"
+  ],
+  "baseline": {
+    "bottle": 0.2743903066039037,
+    "pencil": 0.3635100567844958
+  },
+  "cross_fold": {
+    "tune_on_bottle__test_on_pencil": {
+      "params": {
+        "edge_percentile": 90,
+        "min_high": 30,
+        "colorspace": "bgr",
+        "min_fill": 0.35,
+        "fallback": "hull",
+        "close_sizes": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          17,
+          25,
+          35
+        ]
+      },
+      "train_iou": 0.7904837488203312,
+      "test_iou": 0.34099378528457897,
+      "baseline_test_iou": 0.3635100567844958
+    },
+    "tune_on_pencil__test_on_bottle": {
+      "params": {
+        "edge_percentile": 70,
+        "min_high": 30,
+        "colorspace": "bgr",
+        "min_fill": 0.2,
+        "fallback": "hull",
+        "close_sizes": [
+          3,
+          5,
+          7,
+          9,
+          13,
+          17,
+          25,
+          35
+        ]
+      },
+      "train_iou": 0.6063585851773735,
+      "test_iou": 0.47503808650273593,
+      "baseline_test_iou": 0.2743903066039037
+    }
+  },
+  "all_data": {
+    "params": {
+      "blur": 5,
+      "edge_percentile": 80,
+      "low_ratio": 0.4,
+      "min_high": 15,
+      "margin": 0.15,
+      "close_sizes": [
+        3,
+        5,
+        7,
+        9,
+        13,
+        17,
+        25,
+        35
+      ],
+      "min_fill": 0.35,
+      "max_fill": 0.97,
+      "open_size": 3,
+      "colorspace": "bgr",
+      "fallback": "hull"
+    },
+    "in_sample_iou": 0.6063546042703148,
+    "baseline_iou": 0.3160753510432129
+  }
+}

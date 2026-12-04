@@ -1,0 +1,1 @@
+{"version":1,"frame":{"name":"000090.png","index":6,"timestamp":0.0,"width":720,"height":1280},"camera":{},"objects":[{"id":"bottle1","label":"bottle1","method":"canny","box":[0.0,0.40703,0.26528,0.94922],"contours":[],"area_frac":0.0,"runtime_ms":19.2,"ok":false}]}

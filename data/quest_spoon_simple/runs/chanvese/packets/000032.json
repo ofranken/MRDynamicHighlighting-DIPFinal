@@ -1,0 +1,1 @@
+{"version":1,"frame":{"name":"000032.png","index":8,"timestamp":0.0,"width":1280,"height":960},"camera":{},"objects":[{"id":"spoon1","label":"spoon1","method":"chanvese","box":[0.39062,0.57708,0.92422,0.99896],"contours":[[[0.39062,0.58125],[0.39062,0.99792],[0.92344,0.99792],[0.92344,0.57708]]],"area_frac":0.216379,"runtime_ms":174.93,"ok":true}]}

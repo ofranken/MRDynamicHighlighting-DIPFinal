@@ -1,4 +1,4 @@
-Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+Library: C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --platform=Android
 --minimum-os-version=
 --backend=burst-llvm-19
@@ -9,10 +9,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Burst.BurstCompiler+BurstCompilerHelper, Unity.Burst, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::IsBurstEnabled()--8c2be93e18276203cbd918daa2748a10
@@ -125,10 +125,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=UnityEngine.Rendering.GPUResidentDrawerBurst, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::ClassifyMaterials(Unity.Collections.NativeArray`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|Unity.Collections.NativeParallelHashMap`2+ReadOnly[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Rendering.BatchMaterialID, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|Unity.Collections.NativeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|Unity.Collections.NativeList`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|Unity.Collections.NativeList`1[[UnityEngine.Rendering.GPUDrivenPackedMaterialData, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null)--f259e9421b556600f769263137cdc7bc
@@ -241,10 +241,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=UnityEngine.XR.Hands.Gestures.XRHandOrientationUtility, Unity.XR.Hands, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::GetHandAxisDirection(Unity.Mathematics.float3&, Unity.Mathematics, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|UnityEngine.XR.Hands.Gestures.XRHandAxis, Unity.XR.Hands, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|Unity.Mathematics.quaternion&, Unity.Mathematics, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--0ef4d50576f0f00022da4f79ae773f01
@@ -293,10 +293,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.InferenceEngine.CPUBackend+ConvJob, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null::CanUseDepthwiseConvKernel(Unity.InferenceEngine.CPUBackend+ConvJob*, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null)--12e9e7857c4033ddc99b88faa5f360a1
@@ -311,10 +311,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --target-framework=NetFramework
 --float-mode=Fast
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.InferenceEngine.IParallelForBatchExtensions+ParallelForBatchJobStruct`1[[Unity.InferenceEngine.CPUBackend+ArgMinIntLastJob, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null]], Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null::Execute(Unity.InferenceEngine.CPUBackend+ArgMinIntLastJob&, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--1ffab6ec9fe4e60012c29f7d287a65a3
@@ -383,10 +383,10 @@ Library: C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicM
 --target-framework=NetFramework
 --float-mode=Fast
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\Burst
+--temp-folder=C:\dev\MRDIP\DynamicMROutlines\Temp\Burst
 --key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.66f2/Editor/Data/PlaybackEngines/AndroidPlayer
---decode-folder=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Library\Burst
---output=C:\Users\frank\Documents\CS4560\MRDynamicHighlighting-DIPFinal\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
+--decode-folder=C:\dev\MRDIP\DynamicMROutlines\Library\Burst
+--output=C:\dev\MRDIP\DynamicMROutlines\Temp\BurstOutput\tempburstlibs\arm64-v8a\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Jobs.IJobParallelForExtensions+ParallelForJobStruct`1[[Unity.InferenceEngine.CPUBackend+GlobalAverageVariancePoolJob, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null]], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::Execute(Unity.InferenceEngine.CPUBackend+GlobalAverageVariancePoolJob&, Unity.InferenceEngine, Version=2.2.1.0, Culture=neutral, PublicKeyToken=null|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089|Unity.Jobs.LowLevel.Unsafe.JobRanges&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null|System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)--9c8f7e49e5d6c73cd86cff8959384762

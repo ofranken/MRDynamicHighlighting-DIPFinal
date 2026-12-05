@@ -1402,7 +1402,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cam: {fileID: 2139229508}
   sceneName: test1
-  autoSeconds: 0
+  intervalSeconds: 0.25
 --- !u!114 &2139229508
 MonoBehaviour:
   m_ObjectHideFlags: 0

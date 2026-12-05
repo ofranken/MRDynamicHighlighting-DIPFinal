@@ -21,9 +21,11 @@ public class FrameRecorder : MonoBehaviour
     // Layout on the headset:  <Scene Name>/rec_001/, rec_002/, ...  (one folder per B start/stop)
     //                         <Scene Name>/stills/                  (A presses when not recording)
     string baseDir, stillsDir, dir; int idx, stillIdx; float next; bool recording;
+    float unlockAt;                                    // ignore buttons briefly after the scene loads (the menu's A/X press)
 
     IEnumerator Start()
     {
+        unlockAt = Time.time + 0.4f;
         baseDir = Path.Combine(Application.persistentDataPath, sceneName);
         stillsDir = Path.Combine(baseDir, "stills");
         Directory.CreateDirectory(stillsDir);
@@ -40,6 +42,7 @@ public class FrameRecorder : MonoBehaviour
     void Update()
     {
         if (!cam.enabled) return;                      // wait until the camera permission is granted
+        if (Time.time < unlockAt) return;
 
         // B toggles continuous recording: 1 buzz = started, 2 buzzes = stopped.
         if (OVRInput.GetDown(OVRInput.Button.Two))

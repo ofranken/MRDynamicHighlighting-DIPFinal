@@ -11,11 +11,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MRPassthroughDataCollector.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/MROutlining_old.unity
+    guid: 3dfb0590377904f4ba46bb85f39296bb
   - enabled: 1
     path: Assets/Scenes/MROutlining.unity
-    guid: 3dfb0590377904f4ba46bb85f39296bb
+    guid: 38a34052e5ac6a345a0d4313f145ec4b
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: dcc725b90921bdb478e16cf907a2475b,
       type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 9878f127bfba67f43a19be93d58ab17e,
       type: 2}
+  m_UseUCBPForAssetBundles: 0

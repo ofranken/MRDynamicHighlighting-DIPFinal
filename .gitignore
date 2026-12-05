@@ -48,3 +48,6 @@ crashlytics-build.properties
 # Android Gradle / Resolver leftovers
 /DynamicMROutlines/Assets/Plugins/Android/*.gradle.tmp
 /DynamicMROutlines/Assets/GeneratedLocalRepo/
+
+# Reference clones of third-party code (Meta sample project); not part of this repo.
+references/

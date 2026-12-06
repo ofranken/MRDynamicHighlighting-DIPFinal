@@ -20,6 +20,15 @@ namespace PassthroughCameraSamples.MultiObjectDetection
         [Space(10)]
         public UnityEvent<int> OnObjectsDetected;
 
+        // Added for this project (not in Meta's original): lets DetectionSnapshotLogger receive every inference
+        // result: class id + box in model-input pixels, the model input size, and the camera pose at inference time.
+        public static event System.Action<IReadOnlyList<(int classId, Vector4 boundingBox)>, Vector2, Pose> DetectionsReceived;
+
+        // Added for this project: set by DetectionControl. Frozen = stop detecting and keep current boxes.
+        // ClassFilter = only keep detections whose label equals this (case-insensitive); empty = all classes.
+        public static bool Frozen;
+        public static string ClassFilter;
+
         internal readonly List<BoundingBoxData> m_boxDrawn = new();
         private string[] m_labels;
         private readonly List<BoundingBoxData> m_boxPool = new();
@@ -36,6 +45,7 @@ namespace PassthroughCameraSamples.MultiObjectDetection
 
         private void Update()
         {
+            if (Frozen) return;   // added for this project: keep boxes while frozen
             // Remove boxes that haven't been updated recently
             for (int i = m_boxDrawn.Count - 1; i >= 0; i--)
             {
@@ -57,6 +67,13 @@ namespace PassthroughCameraSamples.MultiObjectDetection
 
         public void DrawUIBoxes(List<(int classId, Vector4 boundingBox)> detections, Vector2 inputSize, Pose cameraPose)
         {
+            if (Frozen) return;                                              // added for this project
+            if (!string.IsNullOrEmpty(ClassFilter) && m_labels != null)     // added for this project
+            {
+                detections.RemoveAll(d => d.classId < 0 || d.classId >= m_labels.Length ||
+                    !string.Equals(m_labels[d.classId].Trim(), ClassFilter, System.StringComparison.OrdinalIgnoreCase));
+            }
+            DetectionsReceived?.Invoke(detections, inputSize, cameraPose);   // added for this project
             Vector2 currentResolution = m_cameraAccess.CurrentResolution;
 
             if (detections.Count == 0)

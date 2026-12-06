@@ -50,7 +50,7 @@ namespace PassthroughCameraSamples.MultiObjectDetection
 
             while (true)
             {
-                while (m_uiMenuManager.IsPaused)
+                while (m_uiMenuManager.IsPaused || SentisInferenceUiManager.Frozen)   // Frozen added for this project
                 {
                     yield return null;
                 }

@@ -1,0 +1,148 @@
+{
+  "frames": {
+    "000000.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          430,
+          326,
+          1079,
+          512
+        ]
+      }
+    ],
+    "000003.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          429,
+          311,
+          1025,
+          508
+        ]
+      }
+    ],
+    "000006.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          451,
+          183,
+          955,
+          471
+        ]
+      }
+    ],
+    "000009.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          486,
+          113,
+          902,
+          416
+        ]
+      }
+    ],
+    "000012.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          526,
+          207,
+          908,
+          619
+        ]
+      }
+    ],
+    "000015.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          511,
+          247,
+          923,
+          752
+        ]
+      }
+    ],
+    "000018.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          534,
+          295,
+          971,
+          867
+        ]
+      }
+    ],
+    "000021.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          630,
+          370,
+          894,
+          841
+        ]
+      }
+    ],
+    "000024.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          569,
+          341,
+          849,
+          815
+        ]
+      }
+    ],
+    "000027.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          446,
+          352,
+          1227,
+          870
+        ]
+      }
+    ],
+    "000030.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          455,
+          413,
+          1157,
+          727
+        ]
+      }
+    ],
+    "000033.png": [
+      {
+        "id": "scissors1",
+        "label": "scissors1",
+        "box": [
+          477,
+          437,
+          1170,
+          700
+        ]
+      }
+    ]
+  }
+}

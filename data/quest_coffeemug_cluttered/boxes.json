@@ -1,0 +1,160 @@
+{
+  "frames": {
+    "000000.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          628,
+          354,
+          839,
+          487
+        ]
+      }
+    ],
+    "000002.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          636,
+          371,
+          864,
+          508
+        ]
+      }
+    ],
+    "000004.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          688,
+          349,
+          935,
+          498
+        ]
+      }
+    ],
+    "000006.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          675,
+          388,
+          937,
+          581
+        ]
+      }
+    ],
+    "000008.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          639,
+          391,
+          918,
+          573
+        ]
+      }
+    ],
+    "000010.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          607,
+          442,
+          933,
+          631
+        ]
+      }
+    ],
+    "000012.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          641,
+          290,
+          928,
+          470
+        ]
+      }
+    ],
+    "000014.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          605,
+          282,
+          921,
+          442
+        ]
+      }
+    ],
+    "000016.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          579,
+          341,
+          907,
+          557
+        ]
+      }
+    ],
+    "000018.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          675,
+          334,
+          957,
+          517
+        ]
+      }
+    ],
+    "000020.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          650,
+          275,
+          993,
+          509
+        ]
+      }
+    ],
+    "000022.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          702,
+          155,
+          1060,
+          402
+        ]
+      }
+    ],
+    "000024.png": [
+      {
+        "id": "coffeemug1",
+        "label": "coffeemug1",
+        "box": [
+          748,
+          353,
+          1093,
+          564
+        ]
+      }
+    ]
+  }
+}

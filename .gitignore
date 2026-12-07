@@ -51,3 +51,6 @@ crashlytics-build.properties
 
 # Reference clones of third-party code (Meta sample project); not part of this repo.
 references/
+
+# GrabCut test harness build output
+tools/grabcut_test/bin/

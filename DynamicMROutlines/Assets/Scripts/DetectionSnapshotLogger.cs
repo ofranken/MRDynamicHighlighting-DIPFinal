@@ -9,7 +9,7 @@ using PassthroughCameraSamples.MultiObjectDetection;
 using UnityEngine;
 
 /// <summary>
-/// Right index trigger = snapshot. On the next detector result it saves:
+/// Right thumbstick click = snapshot (the index trigger now switches Box/Outline view). On the next detector result it saves:
 ///   frames/NNNNNN.png        the passthrough camera frame (same resolution as the data collector)
 ///   quest_meta/NNNNNN.json   timestamp, intrinsics, camera pose (same format as the data collector)
 ///   boxes.json               detector boxes in PIXELS, in the format the Python pipeline reads
@@ -69,7 +69,7 @@ public class DetectionSnapshotLogger : MonoBehaviour
 
     void Update()
     {
-        if (OVRInput.GetDown(OVRInput.Button.PrimaryIndexTrigger, OVRInput.Controller.RTouch))
+        if (OVRInput.GetDown(OVRInput.Button.PrimaryThumbstick, OVRInput.Controller.RTouch))
         {
             _pending = true;
             _pendingSince = Time.unscaledTime;

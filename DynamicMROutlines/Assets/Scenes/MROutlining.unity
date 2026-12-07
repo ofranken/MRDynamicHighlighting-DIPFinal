@@ -939,6 +939,8 @@ GameObject:
   - component: {fileID: 930712132}
   - component: {fileID: 930712131}
   - component: {fileID: 930712134}
+  - component: {fileID: 930712136}
+  - component: {fileID: 930712135}
   m_Layer: 0
   m_Name: DetectionTools
   m_TagString: Untagged
@@ -976,10 +978,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   uiInference: {fileID: 1711459072}
-  lineMaterial: {fileID: 2100000, guid: 70d931de20d7c9943b50d38837ef4184, type: 2}
-  color: {r: 0.6392157, g: 0.53333336, b: 0.7254902, a: 1}
+  lineMaterial: {fileID: 2100000, guid: 543817408bee7ba439937e1c57986eb0, type: 2}
+  color: {r: 1, g: 0.16470589, b: 0.16470589, a: 1}
   lineWidth: 0.004
   depthRatio: 1
+  smoothing: 6
 --- !u!4 &930712133
 Transform:
   m_ObjectHideFlags: 0
@@ -1007,8 +1010,50 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e73e78c29f0a4444b6d26a4aefe954f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  onlyClass: 
+  onlyClass: cup
   uiInference: {fileID: 1711459072}
+--- !u!114 &930712135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 930712130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c17c2191675482e4ea921a6709e6f2b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  uiInference: {fileID: 1711459072}
+  cam: {fileID: 1373946501}
+  raycast: {fileID: 1721288809}
+  lineMaterial: {fileID: 2100000, guid: 543817408bee7ba439937e1c57986eb0, type: 2}
+  color: {r: 1, g: 0.16470589, b: 0.16470589, a: 1}
+  lineWidth: 0.004
+  workSide: 256
+  iterations: 5
+  margin: 0.1
+  simplifyPixels: 1.5
+  cooldownSeconds: 0.25
+  maxObjectsPerPass: 2
+  persistSeconds: 3
+--- !u!114 &930712136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 930712130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7ec67e2e5f1eb448ae5b27dba8f009, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  uiInference: {fileID: 0}
+  head: {fileID: 1629220523}
+  labelOffset: {x: -0.3, y: -0.19, z: 0.8}
+  fontSize: 48
+  characterSize: 0.0035
 --- !u!1 &1144808057
 GameObject:
   m_ObjectHideFlags: 0

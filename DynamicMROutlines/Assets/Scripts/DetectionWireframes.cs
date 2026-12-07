@@ -44,6 +44,14 @@ public class DetectionWireframes : MonoBehaviour
             if (uiInference == null) return;
         }
 
+        if (DetectionView.Mode != ViewMode.Box)
+        {
+            // Outline view is active: hide the boxes (the sample keeps tracking them underneath)
+            foreach (var kv in _wires)
+                if (kv.Value.root != null && kv.Value.visible) SetVisible(kv.Value, false);
+            return;
+        }
+
         float k = 1f - Mathf.Exp(-smoothing * Time.deltaTime);
 
         foreach (var box in uiInference.m_boxDrawn)

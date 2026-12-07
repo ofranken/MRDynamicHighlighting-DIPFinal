@@ -1010,7 +1010,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e73e78c29f0a4444b6d26a4aefe954f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  onlyClass: cup
+  onlyClass: 
   uiInference: {fileID: 1711459072}
 --- !u!114 &930712135
 MonoBehaviour:

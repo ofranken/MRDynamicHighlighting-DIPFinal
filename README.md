@@ -72,3 +72,6 @@ To detect only one object type (for example `cup`), set the class filter on the 
 object in the MROutlining scene before building.
 
 More detail on the Unity side: `docs/unity-integration.md`.
+
+## AI Use Statement
+Claude Sonnet 5.5 assisted with the implementation of the data-labeling GUI, porting OpenCV’s GrabCut to C# after finding that OpenCV for Unity required a paid license, and revising the report's wording and formatting in select areas. All Part 1 data were manually collected, labeled, and analyzed without AI. All Part 1 image processing methods were manually implemented. The Unity project and related packages for Quest 3 data collection in Part 1 and spatial outline display in Part 2 were manually implemented, except for the AI assistance with the GrabCut port. The presentation slide deck was designed in Canva without AI assistance.
